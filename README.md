@@ -1,16 +1,16 @@
-# NovaLauncher 🚀
+# Rift Launcher 🚀
 
-A lightweight, blazing-fast Windows desktop launcher inspired by macOS Spotlight. Built with Python and PySide6, featuring a modern glassmorphic interface and native Windows Acrylic blur.
+A lightweight Windows desktop launcher built with Python and PySide6, featuring an expandable deck interface and live command preview.
 
 ## ✨ Features
-- **Instant Activation:** Toggle instantly using `Alt + Space`.
-- **Zero Lag Indexing:** Background multithreading scans your Start Menu and Desktop shortcuts instantly.
-- **Smart Utilities:** Built-in AST-safe calculator, direct system commands (`shutdown`, `taskmgr`, `lock`), and instant web/YouTube search.
-- **Glassmorphic UI:** Smooth borderless pill design with native Windows 11 Acrylic blur.
-- **Single-Instance:** Prevents duplicate processes automatically.
+- **Instant Activation:** Toggle quickly using `Alt + Space`.
+- **Background App Indexing:** Scans Start Menu and Desktop `.lnk` shortcuts in the background using `QThreadPool`.
+- **Smart Utilities:** Built-in AST-safe calculator (copies result to clipboard), system commands (`shutdown`, `restart`, `taskmgr`, `lock`), direct URLs, and Google/YouTube search (`g ...`, `yt ...`).
+- **Split Deck & Live Preview:** Borderless pill bar that expands smoothly into a command list and live preview pane with `↑↓` navigation, `Enter` execution, and `Esc` or outside-click dismissal.
+- **Single-Instance & Focus Wake:** Uses a named Windows mutex and `WM_WAKE` window message so launching it again focuses the running instance instead of spawning duplicates.
 
 ## 📥 How to Download & Use
 1. Go to the **Releases** section on the right side of this repository.
-2. Download the latest `nova_launcher.zip`.
-3. Extract the ZIP file and run `nova_launcher.exe` (it runs quietly in the background).
-4. Press `Alt + Space` anywhere on your screen to bring up the search bar and type away!
+2. Download the latest `rift_launcher.zip` (or standalone `Rift Launcher.exe`).
+3. Extract the files if using a ZIP and run `Rift Launcher.exe` (runs with no console window).
+4. Press `Alt + Space` anywhere on your screen to open the search bar and start typing.
